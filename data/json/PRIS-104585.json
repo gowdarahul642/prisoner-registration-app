@@ -1,0 +1,68 @@
+{
+  "prison_number": "PRIS-104585",
+  "personal_information": {
+    "first_name": "Rahul",
+    "middle_name": "PRK Net",
+    "last_name": "Gowda",
+    "gender": "Male",
+    "date_of_birth": "2026-08-05",
+    "age": 0,
+    "nationality": "Indian",
+    "religion": "",
+    "marital_status": "Single",
+    "languages": [
+      "Hindi"
+    ]
+  },
+  "contact_information": {
+    "mobile_number": "9821401949",
+    "email": "",
+    "address": "xxx",
+    "city": "xxx",
+    "state": "xxx",
+    "pin_code": "400072",
+    "country": "India"
+  },
+  "family_information": {
+    "relative_name": "beta",
+    "relationship": "Son",
+    "contact_number": "7208627780",
+    "alt_contact_number": "",
+    "address": "",
+    "email": "gowdarahul642@gmail.com"
+  },
+  "crime_information": {
+    "crime_classification": "Human Trafficking",
+    "crime_description": "",
+    "fir_number": "",
+    "case_number": "9889098",
+    "court_name": "supreme",
+    "sentence_duration": "90",
+    "date_of_admission": "2026-08-03"
+  },
+  "education": {
+    "highest_qualification": "No Formal Education",
+    "can_read_write": "Yes",
+    "previous_occupation": ""
+  },
+  "skills": [
+    "Carpentry"
+  ],
+  "medical_information": {
+    "blood_group": "",
+    "existing_diseases": "",
+    "disabilities": "",
+    "allergies": "",
+    "current_medications": "",
+    "emergency_notes": ""
+  },
+  "rehabilitation_interests": [],
+  "personal_goals": "",
+  "image": "data/images/PRIS-104585.png",
+  "declaration": {
+    "text": "I declare that the information provided is true to the best of my knowledge.",
+    "typed_signature": "Rahul Gowda",
+    "signature_date": "2026-08-11"
+  },
+  "created_at": "2026-08-11T21:37:35.042138"
+}
